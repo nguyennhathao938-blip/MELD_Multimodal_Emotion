@@ -1,0 +1,2 @@
+# Multimodal Sentiment and Emotion Recognition on MELD Dataset
+> This project implements a lightweight multimodal classification system for conversational sentiment and emotion analysis using Logistic Regression. By combining TF-IDF n-gram features for text and 220-dimensional acoustic features (MFCC, Chroma, and Mel-spectrogram) for audio, the model achieves fast training, low computational overhead, and real-time inference via an interactive Gradio web interface.
